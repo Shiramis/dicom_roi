@@ -1,0 +1,7 @@
+/dicoms
+/dicom_metadata.xlsx
+/extract_metadata.py
+/lung_segmentation.py
+/lung_toRoi.spec
+/main.py
+/medsam_vit_b.pth
